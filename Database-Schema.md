@@ -1,5 +1,4 @@
-https://github.com/droid97/solo-project/blob/main/authenticate-me/frontend/images/databseschema.drawio%20(3).png
-
+![Data base ](https://github.com/droid97/solo-project/blob/main/authenticate-me/frontend/images/databseschema.drawio%20(3).png)
 Users
 | Column name   | Data Type     | Details                   |
 | ------------- | ------------- | ------------------------- |
