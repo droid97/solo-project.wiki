@@ -1,4 +1,3 @@
-![Db](https://github.com/droid97/solo-project/blob/main/authenticate-me/frontend/images/databseschema.drawio.png)
 
 
 Users
