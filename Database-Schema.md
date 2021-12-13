@@ -10,14 +10,14 @@ Users
 | updated_at    | datetime      | not null                  |
 
 
-Bookings
+Reviews
 | Column name   | Data Type     | Details                   |
 | ------------- | ------------- | ------------------------- |
 | id            | integer       | not null, PK              |
-| propertiesId  | string        | not null, unique          |
-| userId        | string        | not null, unique |
-| Arriving      | string.binary | not null                  |
-| Departing     | string.binary | not null                  |
+| userId        | string        | not null, unique          |
+| propertyId    | string.binary | not null                  |
+| commentHeader | string.binary | not null 
+| commentBody   | string.binary | not null                 |
 | created_at    | datetime      | not null                  |
 | updated_at    | datetime      | not null                  |
 
@@ -31,7 +31,8 @@ Properties
 | city          | varchar       | not null                  |
 | state         | varchar       | not null                  |
 | country       | varchar       | not null                  |
-| price         | decimal       | not null                  |
+| price         | decimal       | not null     
+| imgUrl        | string        | not null              |
 | created_at    | datetime      | not null                  |
 | updated_at    | datetime      | not null                  |
 
